@@ -6,3 +6,9 @@ __pycache__/
 *.pyc
 .DS_Store
 .claude/skills/collage/tools/node_modules/
+.venv-tts/
+victory/vo_female/
+victory/vo_male/
+victory/cands/
+victory/audio/mix_raw.wav
+out/
