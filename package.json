@@ -1,0 +1,26 @@
+{
+  "name": "video-edits-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vox-style video editing studio (Remotion + HyperFrames + collage kit)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:demo": "remotion render src/index.ts VoxDemo out/vox-demo.mp4",
+    "hf": "hyperframes"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "@remotion/shapes": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "hyperframes": "0.10.40",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+.models/
+out/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/skills/collage/tools/node_modules/

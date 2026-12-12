@@ -1,0 +1,168 @@
+[
+ {
+  "id": "l1",
+  "text": "Every great story starts with a headline.",
+  "duration": 2.155,
+  "words": [
+   {
+    "w": "Every",
+    "start": 0.0,
+    "end": 0.308
+   },
+   {
+    "w": "great",
+    "start": 0.308,
+    "end": 0.616
+   },
+   {
+    "w": "story",
+    "start": 0.616,
+    "end": 0.923
+   },
+   {
+    "w": "starts",
+    "start": 0.923,
+    "end": 1.293
+   },
+   {
+    "w": "with",
+    "start": 1.293,
+    "end": 1.539
+   },
+   {
+    "w": "a",
+    "start": 1.539,
+    "end": 1.601
+   },
+   {
+    "w": "headline.",
+    "start": 1.601,
+    "end": 2.155
+   }
+  ]
+ },
+ {
+  "id": "l2",
+  "text": "Then the paper tears open, and the world moves in layers.",
+  "duration": 3.136,
+  "words": [
+   {
+    "w": "Then",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "w": "the",
+    "start": 0.267,
+    "end": 0.467
+   },
+   {
+    "w": "paper",
+    "start": 0.467,
+    "end": 0.801
+   },
+   {
+    "w": "tears",
+    "start": 0.801,
+    "end": 1.134
+   },
+   {
+    "w": "open,",
+    "start": 1.134,
+    "end": 1.468
+   },
+   {
+    "w": "and",
+    "start": 1.468,
+    "end": 1.668
+   },
+   {
+    "w": "the",
+    "start": 1.668,
+    "end": 1.868
+   },
+   {
+    "w": "world",
+    "start": 1.868,
+    "end": 2.202
+   },
+   {
+    "w": "moves",
+    "start": 2.202,
+    "end": 2.535
+   },
+   {
+    "w": "in",
+    "start": 2.535,
+    "end": 2.669
+   },
+   {
+    "w": "layers.",
+    "start": 2.669,
+    "end": 3.136
+   }
+  ]
+ },
+ {
+  "id": "l3",
+  "text": "From the map, to the timeline, to the numbers that matter.",
+  "duration": 2.944,
+  "words": [
+   {
+    "w": "From",
+    "start": 0.0,
+    "end": 0.245
+   },
+   {
+    "w": "the",
+    "start": 0.245,
+    "end": 0.429
+   },
+   {
+    "w": "map,",
+    "start": 0.429,
+    "end": 0.675
+   },
+   {
+    "w": "to",
+    "start": 0.675,
+    "end": 0.797
+   },
+   {
+    "w": "the",
+    "start": 0.797,
+    "end": 0.981
+   },
+   {
+    "w": "timeline,",
+    "start": 0.981,
+    "end": 1.533
+   },
+   {
+    "w": "to",
+    "start": 1.533,
+    "end": 1.656
+   },
+   {
+    "w": "the",
+    "start": 1.656,
+    "end": 1.84
+   },
+   {
+    "w": "numbers",
+    "start": 1.84,
+    "end": 2.269
+   },
+   {
+    "w": "that",
+    "start": 2.269,
+    "end": 2.515
+   },
+   {
+    "w": "matter.",
+    "start": 2.515,
+    "end": 2.944
+   }
+  ]
+ }
+]
